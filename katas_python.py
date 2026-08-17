@@ -69,11 +69,19 @@ print(f"El resultado es {resul_final}")
 
 
 def notas (lista_notas, nota_aprobado):
-    media = sum(lista_notas)/ len(lista_notas)
+    lista_print = [] #lista vacia para guardar la media y el estado
+    media = sum(lista_notas)/ len(lista_notas) #calculamos la media con las funciones sum() y len()
+    lista_print.append(media)
     if media >= nota_aprobado:
-        estado = "aprobado"
+        lista_print.append("aprobado")
     else: 
-        estado = "suspenso"
-    return estado
+        lista_print.append("suspenso")
+    tupla_notas = tuple(lista_print) #convertimos la lista a tupla
+    return tupla_notas
 
+#ejemplo de uso
+notas_alumna = [7,6,9,5]
+nota_ap_alumna = 5
+estado_alumna = notas(notas_alumna, nota_ap_alumna)
 
+print (f"La media y el estado de las notas de la alumna son {estado_alumna}")
