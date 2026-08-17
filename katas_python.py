@@ -149,10 +149,72 @@ print(lista_nueva)
 
 #8. Escribe un programa que pida al usuario dos números e intente dividirlos. Si el usuario ingresa un valor no numérico o intenta dividir por cero, maneja esas excepciones de manera adecuada. Asegúrate de mostrar un mensaje indicando si la división fue exitosa o no.
 
+def div_num(num1, num2):
+    """función para dividir dos números
+
+    Args:
+        num1 (_float_)
+        num2 (_float_)
+    """
+    try:
+        #bloque de código que puede generar una excepción
+        resultado = float(num1) / float(num2)
+        print(f"La división fue exitosa. El resultado es: {resultado}")
+    except ZeroDivisionError:
+        #bloque de código que se ejecuta si ocurre una excepción de división por cero
+        print("Error: No se puede dividir por cero.")
+    except ValueError:
+        #bloque de código que se ejecuta si ocurre una excepción de valor no numérico
+        print("Error: Por favor, ingrese valores numéricos válidos.")
+    
+
+    #ejemplo de uso
+num1 = input("Ingrese el primer número: ")  
+num2 = input("Ingrese el segundo número: ")
+div_num(num1, num2)       
+
+
+# 9. Escribe una función que tome una lista de nombres de mascotas como parámetro y devuelva una nueva lista excluyendo ciertas mascotas prohibidas en España. La lista de mascotas a excluir es ["Mapache", "Tigre", "Serpiente Pitón", "Cocodrilo", "Oso"].Usa la función filter()
+
+def filtro_mascotas(lista):
+    prohibidas = ["Mapache", "Tigre", "Serpiente Pitón", "Cocodrilo", "Oso"]
+    resultado = list(filter(lambda mascota: mascota not in prohibidas, lista))
+    # función lambda para filtrar las mascotas prohibidas
+    return resultado
+
+#ejemplo de uso
+mis_mascotas = ["Perro", "Mapache", "Gato", "Tigre", "Hámster"]
+print(filtro_mascotas(mis_mascotas))
+
+
+# 10. Escribe una función que reciba una lista de números y calcule su promedio. Si la lista está vacía, lanza una excepción personalizada y maneja el error adecuadamente.
+
+#creamos una excepción personalizada
+class ListaVaciaError(Exception):
+    pass
+def calc_promedio(lista):
+    """recibe una lista de números y calcula el promedio
+
+    Args:
+        lista 
+    """
+    
+    try:
+        promedio = None
+        #comprobamos la excepción y calculamos el promedio
+        if not lista:
+            raise ListaVaciaError("La lista está vacía")
+        promedio = sum(lista) / len(lista)
+    except ListaVaciaError as e:
+         print(e)
+    return promedio
+
+#ejemplo de uso
+print(calc_promedio([2, 4, 6]))
 
 
 
-
+# 11. Escribe un programa que pida al usuario que introduzca su edad. Si el usuario ingresa un valor no numérico o un valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones adecuadamente.
 
 
 
