@@ -2,6 +2,14 @@
 # de cada letra en la cadena. Los espacios no deben ser considerados.
 
 def contar_frecuencias(cadena):
+    """función para contar la frecuencia de cada letra en una cadena de texto
+
+    Args:
+        cadena (string)
+
+    Returns:
+        diccionario con las frecuencias de cada letra
+    """
     frecuencias = {} # Diccionario para almacenar las frecuencias de las letras
     for letra in cadena: # Iterar sobre cada letra en la cadena
         if letra != ' ': # Ignorar espacios
@@ -38,6 +46,15 @@ print(f"El resultado de la función map después de convertilo a lista es: {list
 # 3. Escribe una función que tome una lista de palabras y una palabra objetivo como parámetros. La función debe devolver una lista con todas las palabras de la lista original que contengan la palabra objetivo.
 
 def encontrar_palabras(lista, palabra):
+    """busca las palabras que coincidan con la palabra objetivo
+
+    Args:
+        lista (lista)
+        palabra (string)
+
+    Returns:
+        lista: solo palabras coincidentes
+    """
     nueva_lista = [] #lista vacía para guardas las palabras coincidentes
 
     for string in lista: #bucle para iterar sobre la lista
@@ -54,6 +71,15 @@ print(encontrar_palabras(palabras, "cas"))
 # 4. Genera una función que calcule la diferencia entre los valores de dos listas. Usa la función map()
 
 def diferencia_listas(lista1, lista2):
+    """calcula la diferencia entre dos valores de dos listas distintas
+
+    Args:
+        lista1 (lista): lista de numeros int
+        lista2 (lista): lista de numeros int
+
+    Returns:
+        lista: lista de numeros int
+    """
 #creamos la función usando una función lambda, usando 2 parámetros, a y b, que salen de ambas listas
     resultado = list(map(lambda a, b: a - b, lista1, lista2))
     return resultado
@@ -69,6 +95,15 @@ print(f"El resultado es {resul_final}")
 
 
 def notas (lista_notas, nota_aprobado):
+    """función para calcular la media de notas y el estado de un alumno
+
+    Args:
+        lista_notas (lista): _lista de int_
+        nota_aprobado (_int_): _int_
+
+    Returns:
+        _tupla_
+    """
     lista_print = [] #lista vacia para guardar la media y el estado
     media = sum(lista_notas)/ len(lista_notas) #calculamos la media con las funciones sum() y len()
     lista_print.append(media)
@@ -85,3 +120,103 @@ nota_ap_alumna = 5
 estado_alumna = notas(notas_alumna, nota_ap_alumna)
 
 print (f"La media y el estado de las notas de la alumna son {estado_alumna}")
+
+# 6. Escribe una función que calcule el factorial de un número de manera recursiva.
+
+def factorial(n):
+    """_calcular el factorial de un número_
+
+    Args:
+        n (_int_)
+    """
+    if n == 1:
+        return n
+    else:
+        return n * factorial(n-1)
+#ejemplo de uso
+print(factorial(6))
+
+# 7. Genera una función que convierta una lista de tuplas a una lista de strings. Usa la función map()
+
+def tupla_string(tupla):
+    return str(tupla) # convierte cada tupla a string
+    
+        
+lista_de_tuplas = [(1, "manzana"), (2, "pera"), (3, "plátano")]
+lista_nueva = list(map(tupla_string,lista_de_tuplas)) # con la funcion map recorro toda la lista para aplicar la función
+print(lista_nueva)
+
+
+#8. Escribe un programa que pida al usuario dos números e intente dividirlos. Si el usuario ingresa un valor no numérico o intenta dividir por cero, maneja esas excepciones de manera adecuada. Asegúrate de mostrar un mensaje indicando si la división fue exitosa o no.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
