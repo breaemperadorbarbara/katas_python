@@ -489,7 +489,24 @@ resultado = buscar_nombre()
 print(resultado)
 
 
+# 32. Crea una función que tome un nombre completo y una lista de empleados, busque el nombre completo en la lista y devuelve el puesto del empleado si está en la lista, de lo contrario, devuelve un mensaje indicando que la persona no trabaja aquí.
 
+def buscar_puesto(nombre_completo, empleados):
+    resultado = list(filter(lambda empleado: empleado["nombre"] == nombre_completo, empleados))
+    if not resultado:
+        mensaje = "El empleado no trabaja aquí"
+    else:
+        mensaje = "El puesto del empleado es " + resultado[0]["puesto"]
+    return mensaje
+
+nombre1 = "Laura Gómez"
+empleados = [
+    {"nombre": "Carlos Ruiz", "puesto": "Desarrollador"},
+    {"nombre": "Laura Gómez", "puesto": "Diseñadora"},
+    {"nombre": "Marta López", "puesto": "Analista de datos"}
+]
+
+print(buscar_puesto(nombre1,empleados))
 
 
 
