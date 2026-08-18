@@ -320,31 +320,129 @@ lista_num = [5,7,2]
 print(numero_list(lista_num))
 
 
+# 18. Escribe un programa en Python que cree una lista de diccionarios que contenga información de estudiantes (nombre, edad, calificación) y use la función filter para extraer a los estudiantes con una calificación mayor o igual a 90. Usa la función filter()
+def filtro_calif(estudiantes):
+ 
+    aprobado_alto = list(filter(lambda estudiante: estudiante["calificacion"] >= 90, estudiantes ))
+    return aprobado_alto
+
+estudiantes = [
+        {"nombre": "Ana", "edad": 20, "calificacion": 95},
+        {"nombre": "Luis", "edad": 22, "calificacion": 85},
+        {"nombre": "Marta", "edad": 19, "calificacion": 92},
+        {"nombre": "Pedro", "edad": 21, "calificacion": 78}
+]
+print(filtro_calif(estudiantes))
 
 
+# 19. Crea una función lambda que filtre los números impares de una lista dada.
+
+def impares(lista):
+
+    resultado = list(filter(lambda numero: numero % 2 == 1, lista))
+    return resultado
+
+lista_num2 = [1,2,3,4,5,6,7,8,9,0]
+print(impares(lista_num2))
 
 
+# 20. Para una lista con elementos tipo integer y string obtén una nueva lista sólo con los valores int. Usa la función filter()
+
+def separar_elementos (lista):
+    resultado = list(filter(lambda elemento: type(elemento) == int, lista))
+    return resultado
+
+#ejemplo de uso
+lista_mixta = ["manzana", 5, "pera", 12, "uva", 3, "kiwi", 8]
+print(separar_elementos(lista_mixta))
 
 
+# 21. Crea una función que calcule el cubo de un número dado mediante una función lambda
+
+def cubo(num):
+    resul = (lambda num: num **3) (num)
+    return resul
+
+num = 7
+print(cubo(num))
 
 
+# 22. Dada una lista numérica, obtén el producto total de los valores de dicha lista.Usa la función reduce() .
+
+def producto_lista(lista):
+    total = reduce(lambda acumulado, digito: acumulado * digito, lista)
+    return total
+
+lista = [1,2,3,4,5]
+print(producto_lista(lista))
 
 
+# 23. Concatena una lista de palabras.Usa la función reduce() .
+
+def concatenar(lista):
+    frase = reduce(lambda acumulado, palabra: acumulado + " " + palabra, lista)
+    return frase
+
+palabras = ["El", "conocimiento", "es", "poder"]
+print(concatenar(palabras))
 
 
+# 24. Calcula la diferencia total en los valores de una lista. Usa la función reduce() .
+
+def diferencia(lista):
+    resul = reduce(lambda acumulado, digito: acumulado - digito, lista)
+    return resul
+
+numeros = [45, 120, 78, 200, 33, 150, 99]
+print(diferencia(numeros))
+
+numeros_altos = [1500, 2800, 4200, 9999, 15000, 87340, 120000]
+print(diferencia(numeros_altos))
 
 
+#25. Crea una función que cuente el número de caracteres en una cadena de texto dada.
+
+def contar_caracteres(string):
+    resultado = len(string)
+    return resultado
+
+cadena = "lo esencial es invisible a los ojos"
+print(contar_caracteres(cadena))
 
 
+#26. Crea una función lambda que calcule el resto de la división entre dos números dados.
+
+def resto (num__1, num__2):
+    resto = (lambda num1, num2: num1 % num2) (num__1, num__2)
+    return resto
+
+num_1 = 19
+num_2 = 9
+print(resto(num_1,num_2))
 
 
+# 27. Crea una función que calcule el promedio de una lista de números.
+
+def promedio(lista):
+    total_promedio = sum(lista)/len(lista)
+    return total_promedio
+
+lista_num = [1,2,3,4,5,6,7,8,9]
+print(promedio(lista_num))
 
 
+#28. Crea una función que busque y devuelva el primer elemento duplicado en una lista dada.
 
-
-
-
-
+def buscar_duplicado(lista):
+    nueva_lista = []
+    for elemento in lista:
+        if elemento not in nueva_lista:
+            nueva_lista.append(elemento)
+        else:
+            return elemento
+        
+palabras = ["gato", "perro", "gato", "pájaro", "perro", "pez", "gato"]
+print(buscar_duplicado(palabras))
 
 
 
