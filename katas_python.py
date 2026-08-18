@@ -445,7 +445,48 @@ palabras = ["gato", "perro", "gato", "pájaro", "perro", "pez", "gato"]
 print(buscar_duplicado(palabras))
 
 
+# 29. Crea una función que convierta una variable en una cadena de texto y enmascare todos los caracteres con el carácter '#', excepto los últimos cuatro.
 
+def enmascarar(elemento):
+    cadena = str(elemento)
+    texto = ((len(cadena) - 4) * "#") + cadena[-4:]
+    return texto
+
+#ejemplo de uso
+print(enmascarar("1234567890"))
+
+
+# 30. Crea una función que determine si dos palabras son anagramas, es decir, si están formadas por las mismas letras  pero en diferente orden.
+
+def anagramas(palabra1, palabra2):
+    if sorted(palabra1) == sorted(palabra2):            
+        return ("Las palabras son anagramas")
+    else:
+        return ("Las palabras no son anagramas")
+
+print(anagramas("amor","roma"))
+
+
+# 31. Crea una función que solicite al usuario ingresar una lista de nombres y luego solicite un nombre para buscar en esa lista. Si el nombre está en la lista, se imprime un mensaje indicando que fue encontrado, de lo contrario, se lanza una excepción.
+class NombreNoExiste(Exception):
+    pass
+def buscar_nombre():
+    entrada = input("Introduce una lista de nombres separados por comas: ")
+    lista = list(map(lambda nombre: nombre.strip(), entrada.split(",")))
+
+    nombre = input("Introduce el nombre que desea buscar: ")
+
+    try:
+        mensaje = None
+        if nombre not in lista:
+            raise NombreNoExiste("El nombre no está en la lista")
+        mensaje = ("El nombre está en la lista")
+    except NombreNoExiste as e:
+         mensaje = str(e)
+    return mensaje
+
+resultado = buscar_nombre()
+print(resultado)
 
 
 
