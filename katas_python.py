@@ -508,9 +508,69 @@ empleados = [
 
 print(buscar_puesto(nombre1,empleados))
 
+#33. Crea una función lambda que sume elementos correspondientes de dos listas dadas.
+
+def suma(lista1, lista2):
+    resultado = list(map(lambda a, b: a + b, lista1,lista2))
+    return resultado
+
+lista_1 = [1,2,3,4,5]
+lista_2 = [6,7,8,9,0]
+
+print(suma(lista_1,lista_2))
+
+# 34. Crea la clase Arbol , define un árbol genérico con un tronco y ramas como atributos. Los métodos disponibles son: crecer_tronco , nueva_rama , crecer_ramas , quitar_rama e info_arbol . El objetivo es implementar estos métodos para manipular la estructura del árbol.
+# Código a seguir:
+# 1. Inicializar un árbol con un tronco de longitud 1 y una lista vacía de ramas.
+# 2. Implementar el método crecer_tronco para aumentar la longitud del tronco en una unidad.
+# 3. Implementar el método nueva_rama para agregar una nueva rama de longitud 1 a la lista de ramas.
+# 4. Implementar el método crecer_ramas para aumentar en una unidad la longitud de todas las ramas existentes.
+# 5. Implementar el método quitar_rama para eliminar una rama en una posición específica.
+# 6. Implementar el método
+# info_arbol para devolver información sobre la longitud del tronco, el número de ramas y las longitudes de las mismas.
+# Caso de uso:
+# 1. Crear un árbol.
+# 2. Hacer crecer el tronco del árbol una unidad.
+# 3. Añadir una nueva rama al árbol.
+# 4. Hacer crecer todas las ramas del árbol una unidad.
+# 5. Añadir dos nuevas ramas al árbol.
+# 6. Retirar la rama situada en la posición 2.
+# 7. Obtener información sobre el árbol.
 
 
+class Arbol:
+    def __init__(self):
+        self.tronco = 1
+        self.ramas = []
 
+    def crecer_tronco(self):
+        self.tronco += 1
+
+    def nueva_rama(self):
+        self.ramas.append(1)
+
+    def crecer_ramas(self):
+        for i in range(len(self.ramas)):
+            self.ramas[i] = self.ramas[i] + 1
+
+    def quitar_rama(self, posicion):
+        del self.ramas[posicion]
+
+    def info_arbol(self):
+        longitud_t = self.tronco
+        n_ramas = len(self.ramas)
+        longitud_r = self.ramas
+        return  (f"La longitud del tronco es {longitud_t}\n el número de ramas es {n_ramas} \n y la longitud de las ramas es {longitud_r}")
+
+# Caso de uso
+mi_arbol = Arbol()             # 1. Crear un árbol
+mi_arbol.crecer_tronco()       # 2. Hacer crecer el tronco una unidad
+mi_arbol.nueva_rama()          # 3. Añadir una nueva rama
+mi_arbol.crecer_ramas()        # 4. Hacer crecer todas las ramas una unidad
+mi_arbol.nueva_rama()          # 5. Añadir dos nuevas ramas
+mi_arbol.nueva_rama()
+mi_arbol.quitar_rama(2)        # 6. Retirar la rama en la posición 2
+print(mi_arbol.info_arbol())   # 7. Obtener información del árbol
 
 
 
