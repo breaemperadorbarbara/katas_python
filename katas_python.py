@@ -1,3 +1,5 @@
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 1. Escribe una función que reciba una cadena de texto como parámetro y devuelva un diccionario con las frecuencias
 # de cada letra en la cadena. Los espacios no deben ser considerados.
 
@@ -24,6 +26,8 @@ cadena = "Hola mundo"
 resultado = contar_frecuencias(cadena)
 print(resultado)  # Salida: {'H': 1, 'o': 2, 'l': 1, 'a': 1, 'm': 1, 'u': 1, 'n': 1, 'd': 1}
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 2. Dada una lista de números, obtén una nueva lista con el doble de cada valor. Usa la función map()
 
 #creamos la función que calcula el doble de un número
@@ -42,6 +46,7 @@ print(f"la lista original antes de elevar cada elemento al cuadrado es: {lista_n
 lista_resul = list(map(doble,lista_num))
 print(f"El resultado de la función map después de convertilo a lista es: {lista_resul}")
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 3. Escribe una función que tome una lista de palabras y una palabra objetivo como parámetros. La función debe devolver una lista con todas las palabras de la lista original que contengan la palabra objetivo.
 
@@ -68,6 +73,8 @@ palabras = ["casa", "cascabel", "perro", "mascota"]
 print(encontrar_palabras(palabras, "cas"))
 # como resultado obtenemos ['casa', 'cascabel']
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 4. Genera una función que calcule la diferencia entre los valores de dos listas. Usa la función map()
 
 def diferencia_listas(lista1, lista2):
@@ -90,6 +97,7 @@ listay = [1, 5, 8]
 resul_final = diferencia_listas(listax, listay)
 print(f"El resultado es {resul_final}")
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 5. Ecribe una función que tome una lista de números como parámetro y un valor opcional nota_aprobado, que por defecto es 5. La función debe calcular la media de los números en la lista y determinar si la media es mayor o igual que nota aprobado. Si es así, el estado será "aprobado", de lo contrario, será "suspenso". La función debe devolver una tupla que contenga la media y el estado.
 
@@ -121,6 +129,8 @@ estado_alumna = notas(notas_alumna, nota_ap_alumna)
 
 print (f"La media y el estado de las notas de la alumna son {estado_alumna}")
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 6. Escribe una función que calcule el factorial de un número de manera recursiva.
 
 def factorial(n):
@@ -136,6 +146,8 @@ def factorial(n):
 #ejemplo de uso
 print(factorial(6))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 7. Genera una función que convierta una lista de tuplas a una lista de strings. Usa la función map()
 
 def tupla_string(tupla):
@@ -146,6 +158,7 @@ lista_de_tuplas = [(1, "manzana"), (2, "pera"), (3, "plátano")]
 lista_nueva = list(map(tupla_string,lista_de_tuplas)) # con la funcion map recorro toda la lista para aplicar la función
 print(lista_nueva)
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 #8. Escribe un programa que pida al usuario dos números e intente dividirlos. Si el usuario ingresa un valor no numérico o intenta dividir por cero, maneja esas excepciones de manera adecuada. Asegúrate de mostrar un mensaje indicando si la división fue exitosa o no.
 
@@ -173,6 +186,7 @@ num1 = input("Ingrese el primer número: ")
 num2 = input("Ingrese el segundo número: ")
 div_num(num1, num2)       
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 9. Escribe una función que tome una lista de nombres de mascotas como parámetro y devuelva una nueva lista excluyendo ciertas mascotas prohibidas en España. La lista de mascotas a excluir es ["Mapache", "Tigre", "Serpiente Pitón", "Cocodrilo", "Oso"].Usa la función filter()
 
@@ -186,6 +200,7 @@ def filtro_mascotas(lista):
 mis_mascotas = ["Perro", "Mapache", "Gato", "Tigre", "Hámster"]
 print(filtro_mascotas(mis_mascotas))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 10. Escribe una función que reciba una lista de números y calcule su promedio. Si la lista está vacía, lanza una excepción personalizada y maneja el error adecuadamente.
 
@@ -213,6 +228,7 @@ def calc_promedio(lista):
 print(calc_promedio([2, 4, 6]))
 
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 11. Escribe un programa que pida al usuario que introduzca su edad. Si el usuario ingresa un valor no numérico o un valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones adecuadamente.
 
@@ -242,6 +258,8 @@ def edad(num):
 mi_edad = input("Ingrese su edad: ")
 edad(mi_edad)
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 #12. Genera una función que al recibir una frase devuelva una lista con la longitud de cada palabra. Usa la función map()
 
 def longitud_palabras(frase):
@@ -262,6 +280,8 @@ def longitud_palabras(frase):
 mi_frase = "Lo esencial es invisible a los ojos"
 print(longitud_palabras(mi_frase))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 13. Genera una función la cual, para un conjunto de caracteres, devuelva una lista de tuplas con cada letra en mayúsculas y minúsculas. Las letras no pueden estar repetidas .Usa la función map()
 
 def may_min(cadena):
@@ -274,6 +294,7 @@ def may_min(cadena):
 palabra = "onomatopeya"
 print(may_min(palabra))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 14. Crea una función que retorne las palabras de una lista de palabras que comience con una letra en especifico. Usa la función filter()
 
@@ -286,6 +307,8 @@ def filtro_letra(letra, lista):
 mis_palabras = ["manzana", "pera", "melón", "uva"]
 print(filtro_letra("m", mis_palabras))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 # 15.Crea una función lambda que sume 3 a cada número de una lista dada.
 
 def suma_tres(lista):
@@ -295,6 +318,7 @@ def suma_tres(lista):
 lista_num =[1,2,3,4,5]
 print(suma_tres(lista_num))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 #16. Escribe una función que tome una cadena de texto y un número entero n como parámetros y devuelva una lista de todas las palabras que sean más largas que n. Usa la función filter()
 
@@ -307,6 +331,7 @@ cadena1 = "lo esencial es invisible a los ojos"
 num1 = 3
 print(filtro_string(cadena1,num1))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 17. Crea una función que tome una lista de dígitos y devuelva el número correspondiente. Por ejemplo, [5,7,2] corresponde al número quinientos setenta y dos (572). Usa la función reduce()
 from functools import reduce
@@ -319,6 +344,7 @@ def numero_list(lista):
 lista_num = [5,7,2]
 print(numero_list(lista_num))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 18. Escribe un programa en Python que cree una lista de diccionarios que contenga información de estudiantes (nombre, edad, calificación) y use la función filter para extraer a los estudiantes con una calificación mayor o igual a 90. Usa la función filter()
 def filtro_calif(estudiantes):
@@ -334,6 +360,7 @@ estudiantes = [
 ]
 print(filtro_calif(estudiantes))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 19. Crea una función lambda que filtre los números impares de una lista dada.
 
@@ -345,6 +372,7 @@ def impares(lista):
 lista_num2 = [1,2,3,4,5,6,7,8,9,0]
 print(impares(lista_num2))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 20. Para una lista con elementos tipo integer y string obtén una nueva lista sólo con los valores int. Usa la función filter()
 
@@ -356,6 +384,7 @@ def separar_elementos (lista):
 lista_mixta = ["manzana", 5, "pera", 12, "uva", 3, "kiwi", 8]
 print(separar_elementos(lista_mixta))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 21. Crea una función que calcule el cubo de un número dado mediante una función lambda
 
@@ -366,6 +395,7 @@ def cubo(num):
 num = 7
 print(cubo(num))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 22. Dada una lista numérica, obtén el producto total de los valores de dicha lista.Usa la función reduce() .
 
@@ -376,6 +406,7 @@ def producto_lista(lista):
 lista = [1,2,3,4,5]
 print(producto_lista(lista))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 23. Concatena una lista de palabras.Usa la función reduce() .
 
@@ -386,6 +417,7 @@ def concatenar(lista):
 palabras = ["El", "conocimiento", "es", "poder"]
 print(concatenar(palabras))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 24. Calcula la diferencia total en los valores de una lista. Usa la función reduce() .
 
@@ -399,6 +431,7 @@ print(diferencia(numeros))
 numeros_altos = [1500, 2800, 4200, 9999, 15000, 87340, 120000]
 print(diferencia(numeros_altos))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 #25. Crea una función que cuente el número de caracteres en una cadena de texto dada.
 
@@ -409,6 +442,7 @@ def contar_caracteres(string):
 cadena = "lo esencial es invisible a los ojos"
 print(contar_caracteres(cadena))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 #26. Crea una función lambda que calcule el resto de la división entre dos números dados.
 
@@ -420,6 +454,7 @@ num_1 = 19
 num_2 = 9
 print(resto(num_1,num_2))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 27. Crea una función que calcule el promedio de una lista de números.
 
@@ -430,6 +465,7 @@ def promedio(lista):
 lista_num = [1,2,3,4,5,6,7,8,9]
 print(promedio(lista_num))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 #28. Crea una función que busque y devuelva el primer elemento duplicado en una lista dada.
 
@@ -444,6 +480,7 @@ def buscar_duplicado(lista):
 palabras = ["gato", "perro", "gato", "pájaro", "perro", "pez", "gato"]
 print(buscar_duplicado(palabras))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 29. Crea una función que convierta una variable en una cadena de texto y enmascare todos los caracteres con el carácter '#', excepto los últimos cuatro.
 
@@ -455,6 +492,7 @@ def enmascarar(elemento):
 #ejemplo de uso
 print(enmascarar("1234567890"))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 30. Crea una función que determine si dos palabras son anagramas, es decir, si están formadas por las mismas letras  pero en diferente orden.
 
@@ -466,6 +504,7 @@ def anagramas(palabra1, palabra2):
 
 print(anagramas("amor","roma"))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 31. Crea una función que solicite al usuario ingresar una lista de nombres y luego solicite un nombre para buscar en esa lista. Si el nombre está en la lista, se imprime un mensaje indicando que fue encontrado, de lo contrario, se lanza una excepción.
 class NombreNoExiste(Exception):
@@ -488,6 +527,7 @@ def buscar_nombre():
 resultado = buscar_nombre()
 print(resultado)
 
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 32. Crea una función que tome un nombre completo y una lista de empleados, busque el nombre completo en la lista y devuelve el puesto del empleado si está en la lista, de lo contrario, devuelve un mensaje indicando que la persona no trabaja aquí.
 
@@ -508,6 +548,8 @@ empleados = [
 
 print(buscar_puesto(nombre1,empleados))
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
 #33. Crea una función lambda que sume elementos correspondientes de dos listas dadas.
 
 def suma(lista1, lista2):
@@ -518,6 +560,8 @@ lista_1 = [1,2,3,4,5]
 lista_2 = [6,7,8,9,0]
 
 print(suma(lista_1,lista_2))
+
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 # 34. Crea la clase Arbol , define un árbol genérico con un tronco y ramas como atributos. Los métodos disponibles son: crecer_tronco , nueva_rama , crecer_ramas , quitar_rama e info_arbol . El objetivo es implementar estos métodos para manipular la estructura del árbol.
 # Código a seguir:
@@ -572,13 +616,216 @@ mi_arbol.nueva_rama()
 mi_arbol.quitar_rama(2)        # 6. Retirar la rama en la posición 2
 print(mi_arbol.info_arbol())   # 7. Obtener información del árbol
 
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+# 36. Crea la clase UsuarioBanco ,representa a un usuario de un banco con su nombre, saldo y si tiene o no cuenta corriente. Proporciona métodos para realizar operaciones como retirar dinero, transferir dinero desde otro usuario y agregar dinero al saldo.
+# Código a seguir:
+# 1. Inicializar un usuario con su nombre, saldo y si tiene o no cuenta corriente mediante True y False .
+# 2. Implementar el método retirar_dinero para retirar dinero del saldo del usuario. Lanzará un error en caso de no
+# poder hacerse.
+# 3. Implementar el método transferir_dinero para realizar una transferencia desde otro usuario al usuario actual.
+# Lanzará un error en caso de no poder hacerse.
+# 4. Implementar el método agregar_dinero para agregar dinero al saldo del usuario.
+# Caso de uso:
+# 1. Crear dos usuarios: "Alicia" con saldo inicial de 100 y "Bob" con saldo inicial de 50, ambos con cuenta corriente.
+# PROYECTO LÓGICA: Katas de Python 3
+# 2. Agregar 20 unidades de saldo de "Bob".
+# 3. Hacer una transferencia de 80 unidades desde "Bob" a "Alicia".
+# 4. Retirar 50 unidades de saldo a "Alicia".
+class SaldoInsuficienteError(Exception):
+    pass
+class UsuarioBanco:
+    def __init__(self, nombre, saldo, cuenta_corriente):
+        self.nombre = nombre
+        self.saldo = saldo
+        self.cuenta_corriente = cuenta_corriente
+
+    def retirar_dinero(self, cantidad):
+        if cantidad > self.saldo:
+            raise SaldoInsuficienteError("No tienes saldo suficiente")
+        else:
+            self.saldo = self.saldo - cantidad
+
+    def transferir_dinero(self, otro_usuario, cantidad):
+        
+        otro_usuario.retirar_dinero(cantidad)   # el otro usuario retira la cantidad de su saldo
+        self.saldo = self.saldo + cantidad              # el usuario actual suma esa cantidad
+
+    def agregar_dinero(self, cantidad):
+        self.saldo = self.saldo + cantidad
 
 
+    # Caso de uso
+alicia = UsuarioBanco("Alicia", 100, True)   # 1. Crear a Alicia
+bob = UsuarioBanco("Bob", 50, True)          # 1. Crear a Bob
+
+bob.agregar_dinero(20)                        # 2. Agregar 20 al saldo de Bob -> 70
+try:
+    alicia.transferir_dinero(bob, 80)
+except SaldoInsuficienteError as e:
+    print(e)             # 3. Transferir 80 de Bob a Alicia
 
 
+alicia.retirar_dinero(50)                     # 4. Retirar 50 del saldo de Alicia
+
+print(alicia.saldo)
+print(bob.saldo)
+
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+#37. Crea una función llamada procesar_texto que procesa un texto según la opción especificada: contar_palabras ,reemplazar_palabras , eliminar_palabra . Estas opciones son otras funciones que tenemos que definir primero y llamar dentro de la función procesar_texto .
+# Código a seguir:
+# 1. Crear una función contar_palabras para contar el número de veces que aparece cada palabra en el texto. Tiene
+# que devolver un diccionario.
+# 2. Crear una función reemplazar_palabras para remplazar una palabra_original del texto por una palabra_nueva . Tiene
+# que devolver el texto con el remplazo de palabras.
+# 3. Crear una función eliminar_palabra para eliminar una palabra del texto. Tiene que devolver el texto con la palabra
+# eliminada.
+# 4. Crear la función procesar_texto que tome un texto, una opción(entre "contar", "reemplazar", "eliminar") y un
+# número de argumentos variable según la opción indicada.
+# Caso de uso:
+# Comprueba el funcionamiento completo de la función procesar_texto
+
+def contar_palabras(texto):
+    palabras = texto.split()
+    conteo = {}
+    for palabra in palabras:
+        if palabra in conteo:
+            conteo[palabra] += 1
+        else:
+            conteo[palabra] = 1
+    return conteo
+
+def reemplazar_palabra(texto, palabra_original, palabra_nueva):
+        return texto.replace(palabra_original, palabra_nueva)
+
+def eliminar_palabra(texto, palabra):
+    return reemplazar_palabra(texto, palabra, "")
+        
+def procesar_texto(texto, opcion, *args):
+    if opcion == "contar":
+        return contar_palabras(texto)
+    elif opcion == "reemplazar":
+        return reemplazar_palabra(texto, args[0], args[1])
+    elif opcion == "eliminar":
+        return eliminar_palabra(texto, args[0])
 
 
+# Caso de uso
+mi_texto = "el gato come pescado y el gato duerme"
 
+print(procesar_texto(mi_texto, "contar"))
+# {"el": 2, "gato": 2, "come": 1, "pescado": 1, "y": 1, "duerme": 1}
+
+print(procesar_texto(mi_texto, "reemplazar", "gato", "perro"))
+# "el perro come pescado y el perro duerme"
+
+print(procesar_texto(mi_texto, "eliminar", "pescado"))
+# "el gato come  y el gato duerme"
+
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+# 38. Genera un programa que nos diga si es de noche, de día o tarde según la hora proporcionada por el usuario.
+
+def hora_dia():
+    hora_entrada = input("Introduzca la hora: (formato 24h)")
+    hora = int(hora_entrada)
+    if hora > 6 and hora < 13 :
+        mensaje = "Es de día por la mañana"
+    elif hora >= 13 and hora < 20:
+        mensaje = "Es de día por la tarde"
+    elif hora >= 20 and hora <= 24 or hora >= 0 and hora <= 6:
+        mensaje = "Es de noche"
+    else:
+        mensaje = "La hora es erronea"
+    return mensaje
+
+
+#ejemplo de uso
+print(hora_dia())
+
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+# 39. Escribe un programa que determine qué calificación en texto tiene un alumno en base a su calificación numérica.
+# Las reglas de calificación son:
+# - 0 - 69 insuficiente
+# - 70 - 79 bien
+# - 80 - 89 muy bien
+# - 90 - 100 excelente
+
+def calificaciones():
+    nota_entrada = input("Introduce tu nota: ")
+    nota_num = int(nota_entrada)
+    if nota_num >= 0 and nota_num <= 69:
+        calificacion = "insuficiente"
+    elif nota_num >= 70 and nota_num <= 79:
+        calificacion = "bien"
+    elif nota_num >= 80 and nota_num <= 89:
+        calificacion = "muy bien"
+    elif nota_num >= 90 and nota_num <= 100:
+        calificacion = "excelente"
+    else:
+        calificacion = "calificación erronea"
+    return calificacion
+
+print(calificaciones())
+
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+#40. Escribe una función que tome dos parámetros: figura (una cadena que puede ser "rectangulo" , "circulo" o "triangulo" ) y datos (una tupla con los datos necesarios para calcular el área de la figura).
+
+import math
+
+def calcular_area(figura, datos):
+    if figura == "rectangulo":
+        base = datos[0]
+        altura = datos[1]
+        area = base * altura
+    elif figura == "circulo":
+        radio = datos[0]
+        area = math.pi * (radio**2) 
+    elif figura == "triangulo":
+        base = datos[0]
+        altura = datos[1]
+        area = (base * altura) /2
+    else:
+        area = "No se reconoce la figura"
+    return area
+
+#ejemplo de uso
+print(calcular_area("rectangulo", (5, 3)))   # 5 * 3 = 15
+print(calcular_area("circulo", (4,)))         # π * 4² ≈ 50.27
+print(calcular_area("triangulo", (6, 2)))    # (6*2)/2 = 6.0
+print(calcular_area("hexagono", (1, 2)))     # "No se reconoce la figura"
+
+#---------------------------------------------------------------------------------------------------------------------------------------
+
+# 41. En este ejercicio, se te pedirá que escribas un programa en Python que utilice condicionales para determinar el monto final de una compra en una tienda en línea, después de aplicar un descuento. El programa debe hacer lo siguiente:
+# 1. Solicita al usuario que ingrese el precio original de un artículo.
+# 2. Pregunta al usuario si tiene un cupón de descuento (respuesta sí o no).
+# 3. Si el usuario responde que sí, solicita que ingrese el valor del cupón de descuento.
+# 4. Aplica el descuento al precio original del artículo, siempre y cuando el valor del cupón sea válido (es decir, mayor
+# a cero). Por ejemplo, descuento de 15€.
+# 5. Muestra el precio final de la compra, teniendo en cuenta el descuento aplicado o sin él.
+# 6. Recuerda utilizar estructuras de control de flujo como if, elif y else para llevar a cabo estas acciones en tu programa de Python.
+def descuentos():
+    precio = float(input("Introduce el precio original: "))
+    tiene_cupon = input("¿Tienes un cupón de descuento? (sí/no): ")
+
+    if tiene_cupon == "sí":
+        valor_cupon = int(input("Introduzca el valor del cupón: "))
+        if valor_cupon > 0:
+            precio_final = precio - valor_cupon
+        else:
+            precio_final = precio
+        
+    else:
+        precio_final = precio
+    return precio_final
+
+print(descuentos())
+
+#---------------------------------------------------------------------------------------------------------------------------------------
 
 
 
