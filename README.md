@@ -89,4 +89,6 @@ Algunos ejercicios solicitan datos por teclado (`input()`) durante la ejecución
 Ejercicios trabajados como parte del programa de Data Analytics de The Power MBA.
 
 ---
-
+✒ Autora
+-Bárbara Brea
+-[@breaemperadorbarbara](https://github.com/breaemperadorbarbara)
