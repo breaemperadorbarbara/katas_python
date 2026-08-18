@@ -216,20 +216,108 @@ print(calc_promedio([2, 4, 6]))
 
 # 11. Escribe un programa que pida al usuario que introduzca su edad. Si el usuario ingresa un valor no numérico o un valor fuera del rango esperado (por ejemplo, menor que 0 o mayor que 120), maneja las excepciones adecuadamente.
 
+#creamos las excepciones personalizadas para menor de cero y mayor de 120
+class MenorCero(Exception):
+    pass
+class MayorCientoVeinte(Exception):
+    pass
+def edad(num):
+    #con la estructura try-except comprobamos si el valor introducido es correcto y entra dentro del rango, si es así imprimimos mensaje de edad, sino imprimimos el mensaje de error correspondiente
+    try:
+        edad_num = int(num)
+        if edad_num < 0:
+            raise MenorCero("No puedes ser menor de 0")
+        elif edad_num > 120: 
+            raise MayorCientoVeinte("No puedes ser mayor de 120")
+        print(f"Tu edad es {edad_num}")
+
+    except ValueError:
+        print("Error: Por favor, ingrese valores numéricos válidos.")
+    except MenorCero as e:
+        print(e)
+    except MayorCientoVeinte as e:
+        print(e)
+
+#ejemplo de uso
+mi_edad = input("Ingrese su edad: ")
+edad(mi_edad)
+
+#12. Genera una función que al recibir una frase devuelva una lista con la longitud de cada palabra. Usa la función map()
+
+def longitud_palabras(frase):
+    """calcula la longitud de cada palabra de una frase
+
+    Args:
+        frase (string): frase de la que queremos calcular la longitud de cada palabra
+
+    Returns:
+        lista: lista con la longitud de cada palabra
+    """
+    #separamos la frase en palabras usando split()
+    palabras = frase.split()
+    #usamos map() para aplicar la función len() a cada palabra y convertimos el resultado a lista
+    longitudes = list(map(len, palabras))
+    return longitudes
+
+mi_frase = "Lo esencial es invisible a los ojos"
+print(longitud_palabras(mi_frase))
+
+# 13. Genera una función la cual, para un conjunto de caracteres, devuelva una lista de tuplas con cada letra en mayúsculas y minúsculas. Las letras no pueden estar repetidas .Usa la función map()
+
+def may_min(cadena):
+    letras_unicas = set(cadena) # con set eliminamos los caracteres duplicados
+
+    resultado = list(map(lambda letra: (letra.lower(), letra.upper()), letras_unicas))
+    #utilizamod una funcion lambda para crear la lista de tuplas
+    return resultado
+
+palabra = "onomatopeya"
+print(may_min(palabra))
 
 
+# 14. Crea una función que retorne las palabras de una lista de palabras que comience con una letra en especifico. Usa la función filter()
+
+def filtro_letra(letra, lista):
+    resultado = list(filter(lambda palabra: palabra[0] == letra, lista))
+    #busco el indice[0] de cada palabra para compararlo con la letra especifica 
+    return resultado
+
+#ejemplo de uso
+mis_palabras = ["manzana", "pera", "melón", "uva"]
+print(filtro_letra("m", mis_palabras))
+
+# 15.Crea una función lambda que sume 3 a cada número de una lista dada.
+
+def suma_tres(lista):
+    resultado = list(map(lambda numero: numero + 3, lista))
+    return resultado
+
+lista_num =[1,2,3,4,5]
+print(suma_tres(lista_num))
 
 
+#16. Escribe una función que tome una cadena de texto y un número entero n como parámetros y devuelva una lista de todas las palabras que sean más largas que n. Usa la función filter()
+
+def filtro_string(cadena, num):
+    palabras = cadena.split()
+    resultado = list(filter(lambda palabra: len(palabra) > num, palabras))
+    return resultado
+
+cadena1 = "lo esencial es invisible a los ojos"
+num1 = 3
+print(filtro_string(cadena1,num1))
 
 
+# 17. Crea una función que tome una lista de dígitos y devuelva el número correspondiente. Por ejemplo, [5,7,2] corresponde al número quinientos setenta y dos (572). Usa la función reduce()
+from functools import reduce
 
+def numero_list(lista):
 
+    resultado = reduce(lambda acumulado, digito : acumulado * 10 + digito, lista)
+    return resultado
 
-
-
-
-
-
+lista_num = [5,7,2]
+print(numero_list(lista_num))
 
 
 
